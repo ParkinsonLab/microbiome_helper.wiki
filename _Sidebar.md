@@ -4,7 +4,7 @@
 * [Virtual Box image](./Microbiome-Helper-Virtual-Box)
 
 **Tutorials**
-   * [16S Tutorial](./16S-tutorial-(chemerin))
+   * [16S Tutorial](./Home)
    * [PICRUSt Tutorial](./PICRUSt-tutorial)
 
 **16S/18S/ITS Detailed Resources**
