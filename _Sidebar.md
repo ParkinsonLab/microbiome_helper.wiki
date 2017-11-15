@@ -1,53 +1,30 @@
-* [Wiki home](https://github.com/LangilleLab/microbiome_helper/wiki/Home)
-* [GitHub repository](https://github.com/LangilleLab/microbiome_helper/)
-* [Requirements](https://github.com/LangilleLab/microbiome_helper/wiki/Requirements)
-* [Brief description of scripts](https://github.com/LangilleLab/microbiome_helper/wiki/Brief-description-of-scripts)
-* [Virtual Box image](https://github.com/LangilleLab/microbiome_helper/wiki/Microbiome-Helper-Virtual-Box)
-* [Contact](https://github.com/LangilleLab/microbiome_helper/wiki#contact)
-
-**Wet-Lab Protocols**
-   * [Microbiome Amplicon Sequencing Workflow](https://github.com/LangilleLab/microbiome_helper/wiki/Microbiome-Amplicon-Sequencing-Workflow)
-
-**16S/18S/ITS SOPs**
-   * [16S Bacteria/Archaea SOP](https://github.com/LangilleLab/microbiome_helper/wiki/16S-Bacteria-and-Archaea-Standard-Operating-Procedure)
-   * [18S Eukarya SOP](https://github.com/LangilleLab/microbiome_helper/wiki/18S-Eukarya-Standard-Operating-Procedure)
-   * [ITS2 Fungi SOP](https://github.com/LangilleLab/microbiome_helper/wiki/ITS2-Fungi-Standard-Operating-Procedure)
-
-**Metagenomic SOP**
-   * [Metagenomic SOP](https://github.com/LangilleLab/microbiome_helper/wiki/Metagenomic-standard-operating-procedure)
+* [Wiki home](./Home)
+* [Requirements](./Requirements)
+* [Brief description of scripts](./Brief-description-of-scripts)
+* [Virtual Box image](./Microbiome-Helper-Virtual-Box)
 
 **Tutorials**
-   * [16S Tutorial](https://github.com/LangilleLab/microbiome_helper/wiki/16S-tutorial-(chemerin))
-   * [DADA2 16S Tutorial](https://github.com/LangilleLab/microbiome_helper/wiki/DADA2-16S-Chemerin-Tutorial)
-   * [Metagenomics Tutorial](https://github.com/LangilleLab/microbiome_helper/wiki/Metagenomics-Tutorial-(Humann2))
-   * [PICRUSt Tutorial](https://github.com/LangilleLab/microbiome_helper/wiki/PICRUSt-tutorial)
-   * [PICRUSt Tutorial with de novo Variants](https://github.com/LangilleLab/microbiome_helper/wiki/PICRUSt-Tutorial-with-de-novo-Variants)
-   * [Intro to GNU Parallel](https://github.com/LangilleLab/microbiome_helper/wiki/Quick-Introduction-to-GNU-Parallel) 
-   * [Download From SRA](https://github.com/LangilleLab/microbiome_helper/wiki/Download_From_SRA)
-   * [Random Forest Tutorial in R](https://github.com/LangilleLab/microbiome_helper/wiki/Random-Forest-Tutorial)  
-   * [2017 Summer School](https://github.com/LangilleLab/microbiome_helper/wiki/2017-Summer-School)
-   * [Other tutorials](https://github.com/LangilleLab/microbiome_helper/wiki/other-tutorials)
+   * [16S Tutorial](./16S-tutorial-(chemerin))
+   * [PICRUSt Tutorial](./PICRUSt-tutorial)
 
 **16S/18S/ITS Detailed Resources**
-   * [Stitch reads](https://github.com/LangilleLab/microbiome_helper/wiki/Stitch-reads)
-   * [Sequence QC](https://github.com/LangilleLab/microbiome_helper/wiki/Sequence-QC)
-   * [Remove low quality reads](https://github.com/LangilleLab/microbiome_helper/wiki/Remove-low-quality-reads)
-   * [Remove chimeric reads](https://github.com/LangilleLab/microbiome_helper/wiki/Remove-chimeric-reads)
-   * [OTU picking](https://github.com/LangilleLab/microbiome_helper/wiki/OTU-picking)
-   * [Alpha and beta diversity](https://github.com/LangilleLab/microbiome_helper/wiki/Alpha-and-beta-diversity)
-   * [PICRUSt workflow](https://github.com/LangilleLab/microbiome_helper/wiki/PICRUSt-workflow)
-   * [Predict phenotypes](https://github.com/LangilleLab/microbiome_helper/wiki/Predict-phenotypes)
-   * [Sequence error correction](https://github.com/LangilleLab/microbiome_helper/wiki/Sequence-Error-correction)
-   * [Additional QIIME analysis](https://github.com/LangilleLab/microbiome_helper/wiki/Additional-QIIME-analysis)
+   * [Stitch reads](./Stitch-reads)
+   * [Sequence QC](./Sequence-QC)
+   * [Remove low quality reads](./Remove-low-quality-reads)
+   * [Remove chimeric reads](./Remove-chimeric-reads)
+   * [OTU picking](./OTU-picking)
+   * [Alpha and beta diversity](./Alpha-and-beta-diversity)
+   * [PICRUSt workflow](./PICRUSt-workflow)
+   * [Predict phenotypes](./Predict-phenotypes)
+   * [Sequence error correction](./Sequence-Error-correction)
+   * [Additional QIIME analysis](./Additional-QIIME-analysis)
 
 **Metagenomic Resources**
-   * [Stitch reads](https://github.com/LangilleLab/microbiome_helper/wiki/Stitch-reads)
-   * [Sequence QC](https://github.com/LangilleLab/microbiome_helper/wiki/Sequence-QC)
-   * [Metagenomics Sequencing Pre-processing](https://github.com/LangilleLab/microbiome_helper/wiki/Metagenomics-Sequencing-Pre-processing)
-   * [Taxonomic composition](https://github.com/LangilleLab/microbiome_helper/wiki/Taxonomic-composition)
-   * [Functional profiling](https://github.com/LangilleLab/microbiome_helper/wiki/Functional-profiling)
-   * [Subsample FASTQs](https://github.com/LangilleLab/microbiome_helper/wiki/Subsampling-Metagenomic-FASTQs)
+   * [Stitch reads](./Stitch-reads)
+   * [Sequence QC](./Sequence-QC)
+   * [Metagenomics Sequencing Pre-processing](./Metagenomics-Sequencing-Pre-processing)
+   * [Taxonomic composition](./Taxonomic-composition)
+   * [Functional profiling](./Functional-profiling)
+   * [Subsample FASTQs](./Subsampling-Metagenomic-FASTQs)
 
-**Datasets**
-   * [mSystems paper data](https://github.com/LangilleLab/microbiome_helper/wiki/mSystems-paper-data)
 
