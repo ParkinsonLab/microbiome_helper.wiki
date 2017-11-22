@@ -5,7 +5,7 @@ Name: _______________________________________    Student Number: _______________
 #16S Tutorial Questions
 
 ###Browsing Data
-Question 1: Based on the _Source_ column of map.txt, how many samples are from each of the "BZ" and "CJS" source facilities?  (Change to Wild type vs KO)
+Question 1: Based on the _genotype_ column of map.txt, how many samples are Wild Type, and how many are KOs?
 
 &nbsp;
 
@@ -26,14 +26,14 @@ Question 3: Why isn't the number of FASTQ files in the fastq folder equal to the
 &nbsp;
   
 ### Stitching paired-end reads  
-Question 4: What percent of reads were successfully stitched for sample 40CMK6WT?  (Change to 75CMK8KO)
+Question 4: What percent of reads were successfully stitched for sample 75CMK8KO?
   
 &nbsp;
 
 &nbsp;
   
 #### Filtering reads by quality and length  
-Question 5: How many of sample 36CMK6WT's reads were filtered out for not containing a match to the forward primer (which is the default setting in this case)?  (Change to 75CMK8KO)
+Question 5: How many of sample 75CMK8KO's reads were filtered out for not containing a match to the forward primer (which is the default setting in this case)?
   
 &nbsp;
 
