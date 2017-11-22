@@ -5,7 +5,7 @@ Name: _______________________________________    Student Number: _______________
 #16S Tutorial Questions
 
 ###Browsing Data
-Question 1: Based on the _Source_ column of map.txt, how many samples are from each of the "BZ" and "CJS" source facilities?  
+Question 1: Based on the _Source_ column of map.txt, how many samples are from each of the "BZ" and "CJS" source facilities?  (Change to Wild type vs KO)
 
 &nbsp;
 
@@ -26,22 +26,21 @@ Question 3: Why isn't the number of FASTQ files in the fastq folder equal to the
 &nbsp;
   
 ### Stitching paired-end reads  
-Question 4: What percent of reads were successfully stitched for sample 40CMK6WT?  
+Question 4: What percent of reads were successfully stitched for sample 40CMK6WT?  (Change to 75CMK8KO)
   
 &nbsp;
 
 &nbsp;
   
 #### Filtering reads by quality and length  
-Question 5: How many of sample 36CMK6WT's reads were filtered out for not containing a match to the forward primer (which is the default setting in this case)?  
+Question 5: How many of sample 36CMK6WT's reads were filtered out for not containing a match to the forward primer (which is the default setting in this case)?  (Change to 75CMK8KO)
   
 &nbsp;
 
 &nbsp;
   
 #### Conversion to FASTA and removal of chimeric reads  
-Question 6: What is the mean percent of reads retained after this step, based on the output in the log file ("nonChimeraCallsPercent" column)?  
-  
+Question 6: Based on the output in "chimera\_filter\_log.txt", what is the mean number of chimera calls per sample? What is the mean percent of reads retained after this step ("nonChimeraCallsPercent" column)?
 &nbsp;
 
 &nbsp;
@@ -62,7 +61,7 @@ Question 8: What is the read depth for sample "75CMK8KO"?
 &nbsp; 
   
 ### Using STAMP to test for particular differences  
-Question 9: Look at the barplot for Prevotella and save it to a file. 
+Question 9: Look at the barplot for "g__[Ruminococcus]" and save it to a file. 
 
 &nbsp;
 
