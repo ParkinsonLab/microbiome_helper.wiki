@@ -1,8 +1,21 @@
 
-Name: _______________________________________    Student Number: _____________________________________________
+Name: ________________________    Student Number: ________________________________
 
 
-#16S Tutorial Questions
+##16S Tutorial 
+
+&nbsp;
+
+##Background
+
+16S analysis is a method of microbiome analysis (compared to shotgun metagenomics) that targets the 16S ribosomal RNA gene, as this gene is present in all prokaryotes. It features regions that are conserved among these organisms, as well as variable regions that allow distinction among organisms. These characteristics make this gene useful for analyzing microbial communities at reduced cost compared to metagenomic techniques. A similar workflow can be applied to eukaryotic micro-organisms using the 18S rRNA gene.
+
+This dataset was originally used in a project to determine whether knocking out the protein chemerin affects gut microbial composition. Originally 116 mouse samples acquired from two different facilities were used for this project (only 24 samples were used in this tutorial dataset, for simplicity). Metadata associated with each sample is indicated in the mapping file (map.txt). In this mapping file the genotypes of interest can be seen: wildtype (WT), chemerin knockout (chemerin_KO), chemerin receptor knockout (CMKLR1_KO) and a heterozygote for the receptor knockout (HET). Also of importance are the two source facilities: "BZ" and "CJS". It is generally a good idea to include as much metadata as possible, since this data can easily be explored later on.
+
+To get started, please go to: https://github.com/ParkinsonLab/microbiome_helper/wiki
+&nbsp;
+
+##Questions
 
 ###Browsing Data
 Question 1: Based on the _genotype_ column of map.txt, how many samples are Wild Type, and how many are KOs?
@@ -19,7 +32,11 @@ Question 2: How many reads are in each fastq file in the fastq folder? Note that
 &nbsp;
   
   
-Question 3: Why isn't the number of FASTQ files in the fastq folder equal to the number of samples?  
+Question 3: Why are there two sequence files per sample in the fastq folder? 
+  
+&nbsp;
+
+&nbsp;
   
 &nbsp;
 
@@ -50,7 +67,7 @@ Question 7: What percent of stitched reads was retained for sample 75CMK8KO afte
 &nbsp;
 
 &nbsp;
-  
+
 ### Run open-reference OTU picking pipeline  
   
 #### Rarify reads  
@@ -61,7 +78,7 @@ Question 8: What is the read depth for sample "75CMK8KO"?
 &nbsp; 
   
 ### Using STAMP to test for particular differences  
-Question 9: Look at the barplot for "g__[Ruminococcus]" and save it to a file. 
+Question 9: Based on the barplots in STAMP, which sample has the highest proportion of Oscillospira sequences?
 
 &nbsp;
 

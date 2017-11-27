@@ -118,9 +118,19 @@ $(document).ready(function () {
 </div>
 
 
-<p>Name: _______________________________________ Student Number: _____________________________________________</p>
-<div id="s-tutorial-questions" class="section level1">
-<h1>16S Tutorial Questions</h1>
+<p>Name: ________________________ Student Number: ________________________________</p>
+<div id="s-tutorial" class="section level2">
+<h2>16S Tutorial</h2>
+<p> </p>
+</div>
+<div id="background" class="section level2">
+<h2>Background</h2>
+<p>16S analysis is a method of microbiome analysis (compared to shotgun metagenomics) that targets the 16S ribosomal RNA gene, as this gene is present in all prokaryotes. It features regions that are conserved among these organisms, as well as variable regions that allow distinction among organisms. These characteristics make this gene useful for analyzing microbial communities at reduced cost compared to metagenomic techniques. A similar workflow can be applied to eukaryotic micro-organisms using the 18S rRNA gene.</p>
+<p>This dataset was originally used in a project to determine whether knocking out the protein chemerin affects gut microbial composition. Originally 116 mouse samples acquired from two different facilities were used for this project (only 24 samples were used in this tutorial dataset, for simplicity). Metadata associated with each sample is indicated in the mapping file (map.txt). In this mapping file the genotypes of interest can be seen: wildtype (WT), chemerin knockout (chemerin_KO), chemerin receptor knockout (CMKLR1_KO) and a heterozygote for the receptor knockout (HET). Also of importance are the two source facilities: “BZ” and “CJS”. It is generally a good idea to include as much metadata as possible, since this data can easily be explored later on.</p>
+<p>To get started, please go to: <a href="https://github.com/ParkinsonLab/microbiome_helper/wiki" class="uri">https://github.com/ParkinsonLab/microbiome_helper/wiki</a>  </p>
+</div>
+<div id="questions" class="section level2">
+<h2>Questions</h2>
 <div id="browsing-data" class="section level3">
 <h3>Browsing Data</h3>
 <p>Question 1: Based on the <em>genotype</em> column of map.txt, how many samples are Wild Type, and how many are KOs?</p>
@@ -129,7 +139,9 @@ $(document).ready(function () {
 <p>Question 2: How many reads are in each fastq file in the fastq folder? Note that the raw reads are in FASTQ format.</p>
 <p> </p>
 <p> </p>
-<p>Question 3: Why isn’t the number of FASTQ files in the fastq folder equal to the number of samples?</p>
+<p>Question 3: Why are there two sequence files per sample in the fastq folder?</p>
+<p> </p>
+<p> </p>
 <p> </p>
 <p> </p>
 </div>
@@ -140,7 +152,7 @@ $(document).ready(function () {
 <p> </p>
 <div id="filtering-reads-by-quality-and-length" class="section level4">
 <h4>Filtering reads by quality and length</h4>
-<p>Question 5: How many of sample 36CMK6WT’s reads were filtered out for not containing a match to the forward primer (which is the default setting in this case)? (Change to 75CMK8KO)</p>
+<p>Question 5: How many of sample 75CMK8KO’s reads were filtered out for not containing a match to the forward primer (which is the default setting in this case)?</p>
 <p> </p>
 <p> </p>
 </div>
@@ -164,7 +176,7 @@ $(document).ready(function () {
 </div>
 <div id="using-stamp-to-test-for-particular-differences" class="section level3">
 <h3>Using STAMP to test for particular differences</h3>
-<p>Question 9: Look at the barplot for “g__[Ruminococcus]&quot; and save it to a file.</p>
+<p>Question 9: Based on the barplots in STAMP, which sample has the highest proportion of Oscillospira sequences?</p>
 <p> </p>
 <p> </p>
 </div>

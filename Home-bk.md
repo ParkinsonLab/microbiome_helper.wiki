@@ -1,6 +1,20 @@
-
-Name: _______________________________________    Student Number: _____________________________________________
-
+* [Introduction](#introduction)
+    * [Requirements](#requirements)
+    * [Background](#background)
+    * [Initial Set-up](#initial-set-up)
+* [Pre-processing](#pre-processing)
+    * [Stitching paired-end reads](#stitching-paired-end-reads)
+    * [Quality metrics of stitched reads](#quality-metrics-of-stitched-reads)
+    * [Filtering reads by quality and length](#filtering-reads-by-quality-and-length)
+    * [Conversion to FASTA and removal of chimeric reads](#conversion-to-fasta-and-removal-of-chimeric-reads)
+* [Run open-reference OTU picking pipeline](#run-open-reference-otu-picking-pipeline)
+    * [Remove low confidence OTUs](#remove-low-confidence-otus)
+    * [Rarify reads](#rarify-reads)
+* [Diversity analyses](#diversity-analyses)
+    * [UniFrac beta diversity analysis](#unifrac-beta-diversity-analysis)
+    * [Alpha diversity analysis](#alpha-diversity-analysis)
+    * [Testing for statistical differences](#testing-for-statistical-differences)
+* [Using STAMP to test for particular differences](#using-stamp-to-test-for-particular-differences)
 
 ## Introduction
 
@@ -10,6 +24,8 @@ The tutorial is split into 3 main parts:
 * pre-processing (stitching paired-end reads, measuring their quality, filtering those which failed to meet standards of quality and length, and removing chimeric reads)
 * OTU picking (using QIIME to assign taxonomies, removing OTUs called by very few reads, and rarifying to a reasonable read depth)
 * Some downstream diversity analyses. 
+
+This tutorial is based on a previous tutorial we posted, except this version of the dataset was down-sampled to many fewer reads (you can download the original raw reads [here](https://www.dropbox.com/s/4fqgi6t3so69224/Sinal_Langille_raw_data.tar.gz?dl=1)).
 
 Throughout the tutorial there will be questions to help you learn.
 
@@ -79,19 +95,19 @@ Here is what the first 4 lines should look like:
     106CHE6WT                       106CHE6WT_S336_L001.assembled_filtered.nonchimera.fasta BZ      BZ26    7       WT      wk6
     107CHE6KO                       107CHE6KO_S347_L001.assembled_filtered.nonchimera.fasta BZ      BZ27    7       chemerin_KO     wk6
 
-<!-- **Q1)** Based on the _Source_ column, how many samples are from each of the "BZ" and "CJS" source facilities? -->
+**Q1)** Based on the _Source_ column, how many samples are from each of the "BZ" and "CJS" source facilities?
 
 Now list the filenames in the fastq folder. You can get the number of lines in a file with this command (where "FILENAME" should a file):
 
     wc -l FILENAME 
 
-<!-- **Q2)** How many reads are in each file? Note that the raw reads are in [FASTQ format](https://en.wikipedia.org/wiki/FASTQ_format). -->
+**Q2)** How many reads are in each file? Note that the raw reads are in [FASTQ format](https://en.wikipedia.org/wiki/FASTQ_format). 
 
 You can get the number of FASTQ files in the directory with this command:
 
     ls *fastq | wc -l
 
-<!-- **Q3)** Why isn't the number of FASTQ files equal to the number of samples? -->
+**Q3)** Why isn't the number of FASTQ files equal to the number of samples?
 
 ## Stitching paired-end reads 
 
@@ -109,7 +125,7 @@ Four FASTQ files will be generated for each set of paired-end reads:
   
 The default log file "pear_summary_log.txt" contains the percent of reads either assembled, discarded or unassembled. 
 
-<!-- **Q4)** What percent of reads were successfully stitched for sample 40CMK6WT?  -->
+**Q4)** What percent of reads were successfully stitched for sample 40CMK6WT?  
   
 ### Quality metrics of stitched reads
 
@@ -152,7 +168,7 @@ By default this script will output filtered FASTQs in a folder called "filtered_
 
 If you look in this logfile you will note that ~40% of reads were filtered out for each sample. You can also see the counts and percent of reads dropped at each step. 
 
-<!-- **Q5)** How many of sample 36CMK6WT's reads were filtered out for not containing a match to the forward primer (which is the default setting in this case).-->
+**Q5)** How many of sample 36CMK6WT's reads were filtered out for not containing a match to the forward primer (which is the default setting in this case).
 
 To confirm that the reads were filtered like we wanted we can re-generate the combined FastQC result as before (this would not normally be necessary):
 
@@ -191,9 +207,9 @@ This script will remove any reads called either ambiguously or as chimeric, and 
 
 By default the logfile "chimeraFilter_log.txt" is generated containing the counts and percentages of reads filtered out for each sample. 
 
-<!-- **Q6)** What is the mean percent of reads retained after this step, based on the output in the log file ("nonChimeraCallsPercent" column)? -->
+**Q6)** What is the mean percent of reads retained after this step, based on the output in the log file ("nonChimeraCallsPercent" column)?
 
-<!-- **Q7)** What percent of stitched reads was retained for sample 75CMK8KO after **all** the filtering steps (HINT: you'll need to compare the original number of reads to the number of reads output by chimera_filter.pl)? -->
+**Q7)** What percent of stitched reads was retained for sample 75CMK8KO after **all** the filtering steps (HINT: you'll need to compare the original number of reads to the number of reads output by chimera_filter.pl)?
 
 ## Run open-reference OTU picking pipeline
 
@@ -268,7 +284,7 @@ You can look at the read depth per sample in clustering/otu_table_high_conf_summ
     113CHE6WT: 412.0
     108CHE6KO: 413.0
 
-<!-- **Q8)** What is the read depth for sample "75CMK8KO"? -->
+**Q8)** What is the read depth for sample "75CMK8KO"?
 
 **Note that this is a test dataset and you normally would rarify to a larger read count** (typically in the 1000s).
 
@@ -396,6 +412,6 @@ Change the Group field to "Source" and the profile level to "Level_6" (which cor
 
 Change the plot type to "Bar plot".
 
-<!-- **Q9)** Look at the barplot for Prevotella and save it to a file.-->
+**Q9)** Look at the barplot for Prevotella and save it to a file.
 
 You can see how many genera are significant by clicking "Show only active features".
