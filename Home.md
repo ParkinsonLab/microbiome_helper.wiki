@@ -53,7 +53,7 @@ We are going to work within the Desktop directory so you can easily see the file
 
 Now we need to download the data using 'wget':
 
-    wget https://www.dropbox.com/s/r2jqqc7brxg4jhx/16S_chemerin_tutorial.zip?dl=1 -O 16S_chemerin_tutorial.zip
+    wget https://www.dropbox.com/s/4p9noig8276fib7/16S_chemerin_tutorial.zip?dl=1 -O 16S_chemerin_tutorial.zip
 
 Now decompress the data using "unzip" command and change into that directory:
 
