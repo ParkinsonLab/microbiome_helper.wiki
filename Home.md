@@ -134,9 +134,9 @@ For clarity you should rename the files when using this approach:
 
 In the output folder(s) an HTML file is created for each FASTQ file (or 1 file in the case of the combined approach above). When you open these HTML files in your browser you can look over a number of quality metrics (a number of the metrics do not give useful results due to the nature of 16S sequencing, read more [here](./Sequence-QC)). The most informative metric for our purposes is the "Per base sequence quality", which shows the Phred quality score -- a measure based on the probabilities of base-calling errors by the sequencer -- distribution along the reads. Generally these distributions are skewed lower near the 3' read ends. Also, since all reads have the same forward primer sequence there is no variation at the first few positions, as in the below image for all of the stitched FASTQs combined:
 
-![](https://www.dropbox.com/s/0xdtcs05q1sfev1/combined_fastqc.png?raw=1)
+![](https://camo.githubusercontent.com/a23dc6101e61088cba0106dc5500c58a9eeee44c/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f3536347431326a36783537743838762f636f6d62696e65645f6661737471632e706e673f7261773d31)
 
-You can see the full FastQC report for all stitched reads combined [here](https://www.dropbox.com/s/rs3jmeao3s9vaip/combined_fastqc.html).
+You can see the full FastQC report for all stitched reads combined [here](https://www.dropbox.com/s/iva1f0ornkqt2ya/combined_fastqc.html).
   
 ### Filtering reads by quality and length
 
@@ -164,7 +164,7 @@ To confirm that the reads were filtered like we wanted we can re-generate the co
     mv stdin_fastqc.zip combined_filtered_fastqc.zip
 
 Here is the corresponding distribution of quality scores after filtering the reads:
-![](https://www.dropbox.com/s/aa6isdfhtg5lahd/combined_fastqc_filtered.png?raw=1)
+![](https://camo.githubusercontent.com/a5e49daa1179c08e3a4f6f144992a693d9bcd08b/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f35693936673478396c7464646968762f636f6d62696e65645f6661737471635f66696c74657265642e706e673f7261773d31)
 
 As before, if you'd like to see more details (such as how the read length distribution has changed), you can see that [here](https://www.dropbox.com/s/bg6mzz6gawlpa7q/combined_filtered_fastqc.html).
 
@@ -296,17 +296,17 @@ This QIIME script takes as input the final OTU table, as well as file which cont
 
 Open the weighted HTML file in your browser and take a look, you should see a PCoA very similar to this:
 
-![](https://www.dropbox.com/s/ryamzk9mp7kbbkz/raw_beta.png?raw=1)
+![](https://camo.githubusercontent.com/977710ef6cdf2be82ce190f8d96d85cc6bbdc2ae/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f3768686a7431326a71677866686f6b2f7261775f626574612e706e673f7261773d31)
 
 The actual metadata we are most interested in for this dataset is the "genotype" column of the mapping file, which contains the different genotypes I described at the beginning of this tutorial. Go to the "Colors" tab of the Emperor plot (which is what we were just looking at) and change the selection from "BarcodeSequence" (default) to "genotype". You should see a similar plot to this:
 
-![](https://www.dropbox.com/s/uq4vqse74p1fe4k/raw_geno.png?raw=1)
+![](https://camo.githubusercontent.com/ddc4dc8756b3b964087ce11ef3b73ba07b084692/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f307a666430706e6673647a756164712f7261775f67656e6f2e706e673f7261773d31)
 
 The WT genotype is spread out across both knockout genotypes, which is not what we would have predicted.  
    
 You'll see what's really driving the differences in beta diversity when you change the selection under the "Colors" tab from "genotype" to "Source":
 
-![](https://www.dropbox.com/s/1dr42gaezzjf0ay/raw_sources.png?raw=1)
+![](https://camo.githubusercontent.com/22a48f2a1d85e712c55ece90d4ee1944a550d8ba/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6f713272376a3367356839387374342f7261775f736f75726365732e706e673f7261773d31)
 
 ### Alpha diversity analysis
 
@@ -318,7 +318,7 @@ Note that setting the num_steps higher will give you better resolution, but will
 
 Choose "observed_otus" as the metric and "Source" as the category. You should see this plot:
 
-![](https://www.dropbox.com/s/70twdntt1m3nnlk/alpha.png?raw=1)
+![](https://camo.githubusercontent.com/56775c4b712decbe15dfd1234cbdc6d2907a713b/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6d67756678623735346936636769732f616c7068612e706e673f7261773d31)
 
 There is no difference in the number of OTUs identified in the guts of mice from the BZ facility than the CJS facility, based on this dataset. However, since the rarefaction curves have not reached a plateau, it is likely that this comparison is just incorrect to make with so few reads. Indeed, [with the full dataset you do see a difference in the number of OTUs](./16S-tutorial-(long-running-time)).
 
@@ -352,11 +352,11 @@ We can now take a look at whether the genotypes separate in the re-generated wei
 
 For the BZ source facility:
 
-![](https://www.dropbox.com/s/0xptjwuzikf7jfz/BZ_beta.png?raw=1)
+![](https://camo.githubusercontent.com/576e7331fd64da47214ef77afd98e64896a24cf9/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f7a693135376e7039613673736d62662f425a5f626574612e706e673f7261773d31)
 
 And for the CJS source facility:
 
-![](https://www.dropbox.com/s/by7d555syvv55qa/CJS_beta.png?raw=1)
+![](https://camo.githubusercontent.com/504d13cb7b23298070929063a2ae4abcd8e4bf61/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f337332386c7233743776356e7a39382f434a535f626574612e706e673f7261773d31)
 
 Just by looking at these PCoA plots it's clear that if there is any difference it's subtle. To statistically evaluate whether the weighted UniFrac beta diversities differ among genotypes within each source facility, you can run an analysis of similarity (ANOSIM) test. These commands will run the ANOSIM test and change the output filename:
 
@@ -380,11 +380,11 @@ If you take a look at "final_otu_tables/otu_table.spf" with _less_ you'll see th
 
 Now we're ready to open up STAMP, which you can either do by typing _STAMP_ on the command-line or by clicking the side-bar icon indicated below.  
 
-<img src="https://www.dropbox.com/s/y6kneqwfwf8zvtx/STAMP_icon.png?raw=1" width="233.5" height="293.5">
+<img src="https://camo.githubusercontent.com/44e87756e9bace957148f6038a98d66e698cd34e/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6966796e79306677357463786274362f5354414d505f69636f6e2e706e673f7261773d31" width="233.5" height="293.5">
 
 To load data into STAMP click "File" and then "Load data..." as indicated below.
 
-<img src="https://www.dropbox.com/s/ug2p7812pmgxdv3/STAMP_load_data.png?raw=1" width="267.5" height="191">
+<img src="https://camo.githubusercontent.com/44e87756e9bace957148f6038a98d66e698cd34e/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6966796e79306677357463786274362f5354414d505f69636f6e2e706e673f7261773d31" width="267.5" height="191">
 
 Load "otu_table.spf" as the Profile file and "map.txt" as the Group metadata file. 
 
@@ -392,7 +392,7 @@ As a reminder, the full paths of these files should be: /home/mh_user/Desktop/16
 
 Change the Group field to "Source" and the profile level to "Level_6" (which corresponds to the genus level). Change the heading from "Multiple groups" to "Two groups". The statistical test to "Welch's t-test" and the multiple test correction to "Benjamini-Hochberg FDR" (as shown below).  
 
-<img src="https://www.dropbox.com/s/5fv7hcr5rx5eb2k/STAMP_settings.png?raw=1" width="242.5" height="328.5">
+<img src="https://camo.githubusercontent.com/74a7aa39a190e635256b6faf7e5c0ddd6f4de197/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f63656a7373646d6a676835716d6f332f5354414d505f73657474696e67732e706e673f7261773d31" width="242.5" height="328.5">
 
 Change the plot type to "Bar plot".
 
