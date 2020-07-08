@@ -26,7 +26,7 @@ __Last edited:__ June 2017
 ### Requirements
 * Basic unix skills (This is a good introductory tutorial: http://korflab.ucdavis.edu/bootcamp.html)
 * The exact commands we'll be running assume that you're running this tutorial on our [Ubuntu Desktop virtual box](./MicrobiomeHelper-Virtual-Box). If you are running it elsewhere just be aware you will need to change the file paths. 
-* Download the [tutorial dataset](https://www.dropbox.com/s/r2jqqc7brxg4jhx/16S_chemerin_tutorial.zip?dl=1) (9 MB). I'm assuming the unzipped folder will be in your Desktop.
+* Download the [tutorial dataset](https://www.dropbox.com/s/4p9noig8276fib7/16S_chemerin_tutorial.zip?dl=1) (9 MB). I'm assuming the unzipped folder will be in your Desktop.
 * We will be following [our 16S pipeline](./16S-Bacteria-and-Archaea-Standard-Operating-Procedure), which uses several wrapper scripts to help automate running many files.
 
 ### Background
